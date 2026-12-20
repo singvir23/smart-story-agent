@@ -14,7 +14,7 @@
     "dice-coefficient": "^2.1.1",
     "framer-motion": "^12.6.3",
     "jsdom": "^26.0.0",
-    "next": "15.2.8",
+    "next": "15.5.31",
     "node-fetch": "^3.3.2",
     "posthog-js": "^1.236.2",
     "posthog-node": "^4.11.7",
@@ -31,7 +31,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.2.4",
+    "eslint-config-next": "15.5.31",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
